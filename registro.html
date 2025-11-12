@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ingresa</title>
+    <link rel="stylesheet" href="frank.css">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <header  class="header">
+        <div class="menu container">
+            <a href="#" class="logo"> tecnologia</a>
+            <input type="checkbox" id="menu"/>
+            <label for="menu">
+                <img src="imagenes/menu-icon-png-27.jpg" class="menu-icono" alt="">
+            </label>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="mercazdo.html">Inicio</a></li>
+                    <li><a href="formulario.html">Crea tu cuenta</a></li>
+                    <li><a href="registro.html">Ingrese cuenta</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <br>
+    <form class="form">
+        <h2 class="form-title">inicia sesion</h2>
+        <div class="form-container">
+            <div class="form-group">
+                <input type="text" id="name" class="form-input" placeholder=" ">
+                <label for="name" class="form-label">Nombre de usuario</label>
+                <span class="form-line"></span>
+            </div>   
+            <div class="form-group">
+                <input type="password" name="correo" id="password" class="form-input" placeholder=" ">
+                <label for="password" class="form-label">contraseña:</label>
+                <span class="form-line"></span>
+            </div>
+            <input type="submit" class="form-submit" value="entra">
+        </div>
+        <br>
+        <p class="form-paragraph">quiero hacer el <a href="#" class="form-link">registro</a></p>
+        <br>
+        <nav>
+            <a href="mercazdo.html">inicio</a>
+        </nav>
+    </form>
+ <!--
+    <div class="formulario">
+        <h1>ingresa  a tu cuenta</h1>
+        <form nethod="post">
+            <div class="username">
+                <input type="text" required>
+                <label >nombre de usuario</label>
+            </div>
+            <div class="username">
+                <input type="password" required>
+                <label >contraseña </label>
+            </div>
+            <div class="recordar">¿olvido su contraseña?</div>
+            <input type="submit" value="iniciar">
+            <div class="registrarse">
+                quiero hacer el <a href="#">registro</a>
+            </div>
+        </form>
+    </div>
+    -->
+</body>
+</html>
